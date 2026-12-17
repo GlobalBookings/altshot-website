@@ -147,6 +147,7 @@ export default function Support() {
             </p>
           </section>
         </div>
+        <p className="pb-8 text-center text-sm text-muted">Developed by <a className="underline" href="https://spiresdigital.ca/">Spires Digital</a></p>
       </main>
       <Footer />
     </>
